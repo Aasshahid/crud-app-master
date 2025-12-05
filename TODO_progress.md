@@ -1,0 +1,3 @@
+- [x] Update Login component to include Lightning component as background
+- [x] Update Signup component to position Lightning component as background
+- [x] Verify Lightning.css is properly connected
